@@ -1,0 +1,109 @@
+[Event "Arl-Base Bench vs Maia3_maia3-79m_Elo2400_T0.0"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-Base"]
+[Black "Maia3_maia3-79m_Elo2400_T0.0"]
+[Result "1-0"]
+[Opening "Italian"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. c3 d6 6. b4 Bb6 7. a4 a5 8. b5 Ne7 9. Nbd2 Ng6 10. Bb3 O-O 11. Nc4 Bc5 12. h3 c6 13. O-O Re8 14. d4 exd4 15. cxd4 Bb4 16. e5 dxe5 17. Ncxe5 Nxe5 18. dxe5 Nd5 19. Qc2 h6 20. Bb2 Be6 21. bxc6 bxc6 22. Nd4 c5 23. Nxe6 fxe6 24. Rad1 Qd7 25. Qe4 Rad8 26. Bc2 g5 27. f4 Qg7 28. fxg5 hxg5 29. Bc1 Nc3 30. Rxd8 Rxd8 31. Qe3 Nd5 32. Qxg5 Qxg5 33. Bxg5 Rf8 34. Rxf8+ Kxf8 35. Kf2 c4 36. Kf3 Bc3 37. Ke4 Nb4 38. Bb1 Bb2 39. Bd8 Nc6 40. Bc7 c3 41. Bd6+ Kf7 42. Bc2 Nb4 43. Bxb4 axb4 44. a5 Bc1 45. a6 b3 46. Bxb3 c2 47. Bxc2 Be3 48. Kxe3 Ke7 49. a7 Kd7 50. a8=Q Kc7 51. Qa7+ Kc6 52. Ba4+ Kd5 53. Qd4# 1-0
+
+[Event "Arl-Base Bench vs Maia3_maia3-79m_Elo2400_T0.0"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Maia3_maia3-79m_Elo2400_T0.0"]
+[Black "Arl-Base"]
+[Result "0-1"]
+[Opening "Italian"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 d5 5. exd5 Nxd5 6. O-O Be7 7. Re1 f6 8. d4 Nb6 9. Bb5 Bg4 10. h3 Bxf3 11. Qxf3 Qxd4 12. Bxc6+ bxc6 13. Qxc6+ Qd7 14. Qxd7+ Kxd7 15. Nc3 Rhd8 16. Be3 Ke6 17. Nb5 Nd5 18. c4 Nxe3 19. Nxc7+ Kf7 20. Nxa8 Nc2 21. Nc7 Nxe1 22. Rxe1 Rd2 23. Rb1 Bc5 24. b4 Bxf2+ 25. Kf1 e4 26. Nd5 Bd4 27. a4 Rf2+ 28. Ke1 Rxg2 29. Rd1 Be5 30. c5 Ke6 31. c6 Rg1+ 32. Ke2 Rxd1 33. Kxd1 Kxd5 34. b5 Bc7 35. Ke2 f5 36. Ke3 g5 37. Ke2 f4 38. Kf2 h5 39. Ke2 g4 40. hxg4 hxg4 41. Kf2 g3+ 42. Kg2 f3+ 43. Kf1 g2+ 44. Kf2 Bb6+ 45. Kg3 g1=Q+ 46. Kf4 f2 47. Kf5 f1=Q# 0-1
+
+[Event "Arl-Base Bench vs Maia3_maia3-79m_Elo2400_T0.0"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-Base"]
+[Black "Maia3_maia3-79m_Elo2400_T0.0"]
+[Result "1-0"]
+[Opening "RuyLopez"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. Nc3 f6 6. d4 exd4 7. Qxd4 Qxd4 8. Nxd4 Bd7 9. Bf4 O-O-O 10. f3 Ne7 11. h4 Ng6 12. Be3 Ne5 13. h5 Nc4 14. Bc1 Bc5 15. Nce2 Rhe8 16. b3 Ne5 17. Bb2 f5 18. Nxf5 Bxf5 19. exf5 Bb4+ 20. Kf1 Rd2 21. Bc3 Bxc3 22. Nxc3 Rxc2 23. Ne4 Nd3 24. h6 gxh6 25. Rxh6 Nf4 26. g4 Rd8 27. Rxh7 Rd3 28. Rh8+ Kd7 29. Kg1 Rxf3 30. Rd1+ Ke7 31. Rh7+ Ke8 32. Nf6+ Kf8 33. Rd8# 1-0
+
+[Event "Arl-Base Bench vs Maia3_maia3-79m_Elo2400_T0.0"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Maia3_maia3-79m_Elo2400_T0.0"]
+[Black "Arl-Base"]
+[Result "1/2-1/2"]
+[Opening "RuyLopez"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. d4 Nd6 6. Bxc6 dxc6 7. dxe5 Nf5 8. Qxd8+ Kxd8 9. Nc3 Ke8 10. h3 h5 11. Bf4 Be6 12. Rad1 Be7 13. Ng5 Bc4 14. Rfe1 Rd8 15. b3 Rxd1 16. Rxd1 Ba6 17. e6 Bxg5 18. exf7+ Kxf7 19. Bxg5 Re8 20. Rd7+ Kg6 21. Bf4 Re1+ 22. Kh2 h4 23. Rxc7 Nd4 24. Be3 Nxc2 25. Bxa7 Nb4 26. Bd4 Nc2 27. Bxg7 Rf1 28. Ne4 Bd3 29. Nc5 Bf5 30. Rxb7 Rxf2 31. Kg1 Re2 32. Bc3 Ne3 33. Rg7+ Kh6 34. Rg8 Nd5 35. Bd4 Rxa2 36. Rh8+ Kg5 37. Bf2 Nf4 38. Bxh4+ Kg6 39. Bf2 Rd2 40. Rg8+ Kf7 41. Rg5 Bxh3 42. Be3 Rxg2+ 43. Rxg2 Nxg2 44. Bd2 Nh4 45. Kf2 Ng6 46. Ke3 Ne7 47. Kd4 Nf5+ 48. Ke5 Ne7 49. Kd6 Bg2 50. Bg5 Nf5+ 51. Ke5 Kg6 52. Bd2 Bd5 53. b4 Nh4 54. Bc3 Nf3+ 55. Kd6 Kf5 56. b5 cxb5 57. Kxd5 b4 58. Bxb4 Kf4 59. Nd3+ Kf5 60. Bd6 Ng5 61. Nc5 Nf3 62. Ne4 Kg4 63. Nf6+ Kf5 64. Nd7 Ng5 65. Nc5 Nf3 66. Nd3 Ng5 1/2-1/2
+
+[Event "Arl-Base Bench vs Maia3_maia3-79m_Elo2400_T0.0"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-Base"]
+[Black "Maia3_maia3-79m_Elo2400_T0.0"]
+[Result "1/2-1/2"]
+[Opening "SicilianOpen"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 e5 7. Nb3 Be6 8. Qd2 Nbd7 9. f3 h5 10. a4 Rc8 11. a5 Be7 12. Be2 Qc7 13. Bg5 h4 14. Be3 Nh5 15. Nd5 Bxd5 16. exd5 Qxc2 17. Rc1 Qxd2+ 18. Kxd2 O-O 19. Rxc8 Rxc8 20. Rc1 Rxc1 21. Nxc1 Nf4 22. Bxf4 exf4 23. b4 Nf6 24. Bc4 g5 25. Ne2 Nd7 26. Nd4 Ne5 27. Be2 Kf8 28. Nf5 Ke8 29. b5 axb5 30. Bxb5+ Kd8 31. Kc3 Bf8 32. h3 Kc7 33. Kb4 Ng6 34. Be8 Ne5 35. Kb5 f6 36. Nd4 Be7 37. Ne6+ Kb8 38. Bh5 Nd3 39. Nd4 Ne1 40. Nf5 Bf8 41. Kb6 Nxg2 42. Nd4 Ne3 43. Bf7 Be7 44. Be6 Bd8+ 45. Kb5 Ka7 46. Nf5 Nxf5 47. Bxf5 Bc7 48. Bc8 Kb8 49. Bf5 Bd8 50. a6 bxa6+ 51. Kxa6 Kc7 52. Kb5 Be7 53. Ka6 Bf8 54. Kb5 Bg7 55. Ka6 Bh6 56. Kb5 Bf8 57. Ka6 Be7 58. Kb5 Bd8 59. Ka6 Kb8 60. Kb5 Kb7 61. Bg4 Bb6 62. Bf5 Bd4 63. Kc4 Be5 64. Kb5 Kc7 65. Bg4 Kd8 66. Kc6 Ke7 67. Kc7 Kf7 68. Bf5 Kg7 69. Kd7 Kh6 70. Ke6 Kg7 71. Ke7 Kh6 72. Kf7 Bd4 73. Bg4 Be5 74. Bf5 Bd4 75. Bg4 Be5 1/2-1/2
+
+[Event "Arl-Base Bench vs Maia3_maia3-79m_Elo2400_T0.0"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Maia3_maia3-79m_Elo2400_T0.0"]
+[Black "Arl-Base"]
+[Result "0-1"]
+[Opening "SicilianOpen"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 Be7 8. Qf3 h6 9. Bh4 e5 10. Nf5 Bxf5 11. exf5 Nc6 12. O-O-O exf4 13. Qxf4 d5 14. Bxf6 Bxf6 15. Nxd5 Bg5 16. Nc7+ Qxc7 17. Re1+ Kd8 18. Rd1+ Kc8 19. Qxg5 hxg5 20. Bc4 Qf4+ 21. Kb1 Qxc4 22. Rhe1 Kc7 23. b3 Qc3 24. Re4 Rad8 25. Rde1 Rxh2 26. R4e3 Qxc2+ 27. Kxc2 Rxg2+ 28. Kc3 Rxa2 29. f6 gxf6 30. Rf1 Rd6 31. Ref3 g4 32. Rxf6 Rxf6 33. Rxf6 g3 34. Rxf7+ Kb6 35. Rg7 g2 36. b4 Ka7 37. Kb3 Rf2 38. Kc4 Ne5+ 39. Kd5 Nf7 40. Ke6 Nd8+ 41. Kd7 Nc6 42. Kc7 Nxb4 43. Kc8 Rc2+ 44. Kd7 a5 45. Kd6 a4 46. Ke5 a3 47. Kd4 a2 48. Ke3 a1=Q 49. Rg4 g1=Q+ 50. Rxg1 Qxg1+ 51. Ke4 Qg4+ 52. Ke5 Re2+ 53. Kd6 Qd4+ 54. Kc7 Rc2# 0-1
+
+[Event "Arl-Base Bench vs Maia3_maia3-79m_Elo2400_T0.0"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-Base"]
+[Black "Maia3_maia3-79m_Elo2400_T0.0"]
+[Result "1-0"]
+[Opening "French"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. e5 c5 5. a3 Bxc3+ 6. bxc3 Ne7 7. Qg4 Qc7 8. Qxg7 Rg8 9. Qxh7 cxd4 10. Ne2 Nbc6 11. cxd4 Nxd4 12. Rb1 Nxc2+ 13. Kd1 Bd7 14. Qxc2 Qxe5 15. Ke1 Rc8 16. Qd2 Nf5 17. Qf4 Qf6 18. Bb2 Qg6 19. Rc1 Rxc1+ 20. Bxc1 f6 21. Qb8+ Ke7 22. Qxb7 Nd6 23. Qb4 Rc8 24. f3 Rc4 25. Qd2 Rc2 26. Qd1 Ba4 27. Qd4 Bb5 28. Qxa7+ Kf8 29. Qb8+ Ke7 30. Kf2 Qd3 31. Qa7+ Kf8 32. Bh6+ Ke8 33. Qe3 Qf5 34. g4 Qg6 35. Qxe6+ Kd8 36. Qxd6+ Kc8 37. Qe6+ Bd7 38. Qa6+ Kd8 39. Be3 Qh7 40. Qxf6+ Kc8 41. h4 Qd3 42. Qd4 Qxa3 43. h5 Bb5 44. h6 Qa2 45. h7 Rxe2+ 46. Kg3 Rxe3 47. h8=Q+ Re8 48. Qxe8+ Bxe8 49. Rh8 Kd7 50. Bb5+ Kd6 51. Rxe8 Qb1 52. Qb6# 1-0
+
+[Event "Arl-Base Bench vs Maia3_maia3-79m_Elo2400_T0.0"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Maia3_maia3-79m_Elo2400_T0.0"]
+[Black "Arl-Base"]
+[Result "0-1"]
+[Opening "French"]
+
+1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. Nf3 Ngf6 6. Nxf6+ Nxf6 7. Bd3 c5 8. dxc5 Bxc5 9. O-O Qc7 10. Bg5 Bd7 11. Qe2 h6 12. Bh4 Bd6 13. Rad1 Bc6 14. Bg3 Bxg3 15. hxg3 Rd8 16. Ne5 O-O 17. Nxc6 Qxc6 18. Rd2 Rd5 19. Rfd1 Rfd8 20. c4 R5d7 21. b3 Qc5 22. Bc2 Rxd2 23. Rxd2 Rxd2 24. Qxd2 Qc7 25. Qd4 b6 26. b4 Kf8 27. c5 bxc5 28. bxc5 Nd5 29. Bb3 Ne7 30. Qd6 Qxd6 31. cxd6 Nf5 32. d7 Ke7 33. Ba4 Nd6 34. Kf1 Ne4 35. Bc6 Nc5 36. Ke2 Nxd7 37. Ke3 Kd6 38. Bb5 Nf6 39. f3 Nd5+ 40. Kd4 e5+ 41. Kd3 f5 42. a3 Kc5 43. Bd7 g6 44. Be8 g5 45. Bd7 f4 46. gxf4 Nxf4+ 47. Ke4 Kd6 48. Bh3 Nxh3 49. gxh3 Ke6 50. a4 h5 51. a5 a6 52. Ke3 Kf5 53. Kf2 Kf4 54. Kg2 Ke3 55. Kg3 Ke2 56. Kg2 h4 57. f4 gxf4 58. Kg1 e4 59. Kg2 e3 60. Kg1 f3 61. Kh2 f2 62. Kg2 f1=Q+ 63. Kh2 Qxh3+ 64. Kxh3 Kd3 65. Kxh4 e2 66. Kg4 e1=Q 67. Kf5 Kd4 68. Kf6 Qxa5 69. Ke6 Qe5+ 70. Kd7 Kc5 71. Kc8 Kc6 72. Kd8 a5 73. Kc8 Qe8# 0-1
+
+[Event "Arl-Base Bench vs Maia3_maia3-79m_Elo2400_T0.0"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-Base"]
+[Black "Maia3_maia3-79m_Elo2400_T0.0"]
+[Result "1-0"]
+[Opening "CaroKann"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. g4 Be4 5. f3 Bg6 6. e6 fxe6 7. h4 h5 8. Bd3 Bxd3 9. Qxd3 Qd6 10. Qg6+ Kd8 11. Bg5 Qg3+ 12. Kf1 hxg4 13. Nd2 Nf6 14. Ne2 Qd6 15. Nf4 Nbd7 16. Re1 e5 17. dxe5 Nxe5 18. Qf5 Nxf3 19. Nxf3 gxf3 20. Ne6+ Ke8 21. Rh3 Ne4 22. Bf4 Qb4 23. Rxf3 Rxh4 24. c3 Qc4+ 25. Kg2 Nf6 26. b3 Rg4+ 27. Bg3 Rxg3+ 28. Rxg3 Qh4 29. Nc7+ Kf7 30. Qe6# 1-0
+
+[Event "Arl-Base Bench vs Maia3_maia3-79m_Elo2400_T0.0"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Maia3_maia3-79m_Elo2400_T0.0"]
+[Black "Arl-Base"]
+[Result "0-1"]
+[Opening "CaroKann"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. h4 h5 5. Bd3 Bxd3 6. Qxd3 e6 7. Bg5 Qb6 8. Nd2 c5 9. c4 Nc6 10. Ngf3 cxd4 11. cxd5 Nb4 12. Qb3 Nxd5 13. Qa4+ Qc6 14. Qxc6+ bxc6 15. Nxd4 Nge7 16. Rc1 f6 17. exf6 gxf6 18. Be3 e5 19. Nxc6 Rc8 20. Ne4 Rxc6 21. Rxc6 Nxc6 22. Ke2 f5 23. Ng5 f4 24. Bd2 Be7 25. Rc1 Kd7 26. Ne4 Nd4+ 27. Kd3 Rb8 28. b3 Rg8 29. g3 fxg3 30. fxg3 Rf8 31. Kc4 Ke6 32. Re1 Rc8+ 33. Kd3 Nf3 34. Rf1 Nxd2 35. Kxd2 Bb4+ 36. Kd3 Rg8 37. Ng5+ Kd7 38. Rf7+ Be7 39. Ke4 Kd6 40. Rf5 Nc3+ 41. Kd3 Nxa2 42. Ne4+ Ke6 43. Rxh5 Nb4+ 44. Kc4 Rg4 45. Rh6+ Kf5 46. Rh7 Rxe4+ 47. Kb5 Ke6 48. h5 Rg4 49. h6 Rxg3 50. Rh8 Rxb3 51. h7 Nd5+ 52. Kc4 Rh3 53. Kb5 Nf6 54. Ra8 Rxh7 55. Rxa7 e4 56. Kc4 Nd7 57. Kd4 Rh4 58. Ra6+ Bd6 59. Ke3 Nf6 60. Kd4 Rh3 61. Ra8 Rd3+ 62. Kc4 Ke5 63. Ra5+ Kf4 64. Ra6 Nd7 65. Ra7 Ne5+ 66. Kb5 e3 67. Ra4+ Kf3 68. Ra1 e2 69. Rh1 Rd1 70. Rh3+ Kg4 71. Re3 e1=Q 72. Rxe1 Rxe1 73. Kb6 Rb1+ 74. Ka5 Nc4+ 75. Ka4 Rb4# 0-1

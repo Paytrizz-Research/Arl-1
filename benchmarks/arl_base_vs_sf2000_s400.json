@@ -1,0 +1,18 @@
+{
+  "arl_name": "Arl-Base",
+  "checkpoint": "C:\\Users\\syhrl\\Downloads\\Chess\\checkpoints\\arl_stage3_base\\best.pt",
+  "opponent": "Stockfish19_Elo2000",
+  "simulations": 400,
+  "batch_size": 16,
+  "temperature": 0.0,
+  "games": 10,
+  "wins": 9,
+  "draws": 1,
+  "losses": 0,
+  "score_pct": 95.0,
+  "estimated_elo_diff": 511.5,
+  "estimated_arl_elo": 2511.5,
+  "avg_arl_move_ms": 775.6,
+  "avg_arl_nps": 751.9,
+  "elapsed_sec": 397.8
+}

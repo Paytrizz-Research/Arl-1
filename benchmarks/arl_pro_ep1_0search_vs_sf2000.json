@@ -1,0 +1,18 @@
+{
+  "arl_name": "Arl-Pro",
+  "checkpoint": "checkpoints\\arl_stage4_pro\\best.pt",
+  "opponent": "Stockfish19_Elo2000",
+  "simulations": 1,
+  "batch_size": 1,
+  "temperature": 0.0,
+  "games": 10,
+  "wins": 1,
+  "draws": 4,
+  "losses": 5,
+  "score_pct": 30.0,
+  "estimated_elo_diff": -147.2,
+  "estimated_arl_elo": 1852.8,
+  "avg_arl_move_ms": 68.6,
+  "avg_arl_nps": 14.7,
+  "elapsed_sec": 99.7
+}

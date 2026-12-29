@@ -1,0 +1,18 @@
+{
+  "arl_name": "Arl-Pro",
+  "checkpoint": "checkpoints\\arl_stage4_pro\\best.pt",
+  "opponent": "Maia3_maia3-79m_Elo2400_T0.0",
+  "simulations": 400,
+  "batch_size": 16,
+  "temperature": 0.0,
+  "games": 10,
+  "wins": 8,
+  "draws": 2,
+  "losses": 0,
+  "score_pct": 90.0,
+  "estimated_elo_diff": 381.7,
+  "estimated_arl_elo": null,
+  "avg_arl_move_ms": 1335.4,
+  "avg_arl_nps": 336.3,
+  "elapsed_sec": 611.6
+}

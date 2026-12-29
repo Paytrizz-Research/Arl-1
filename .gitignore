@@ -1,0 +1,45 @@
+# Python / env
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/dist/
+/build/
+.pytest_cache/
+
+# Data, checkpoints, weights, and large binaries (published separately on HuggingFace)
+/data/
+/checkpoints/
+/tools/
+/logs/
+/hf_release/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.zst
+*.tar
+*.tmp
+*.exe
+*.pyd
+*.so
+
+# Rust build artifacts
+/rust_mcts/target/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets / API tokens (never commit)
+.env
+.env.*
+.lichess_token
+
+# Private internal research / agent notes (never push)
+/AGENTS.md
+/PROGRESS.md
+/CHANGELOG.md
+/ROADMAP.md

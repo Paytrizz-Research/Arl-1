@@ -1,0 +1,109 @@
+[Event "Arl-Pro Bench vs Stockfish19_Elo2600"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-Pro"]
+[Black "Stockfish19_Elo2600"]
+[Result "1-0"]
+[Opening "Italian"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 6. Nxf7 Kxf7 7. Qf3+ Ke8 8. Bxd5 Qf6 9. Bxc6+ bxc6 10. Qh5+ Qg6 11. Qxg6+ hxg6 12. d3 e4 13. dxe4 Bd6 14. Be3 Be5 15. c3 Bf6 16. Nd2 a5 17. Kd1 a4 18. Kc2 g5 19. h3 Ba6 20. Rae1 Kf7 21. Nf3 Rhd8 22. Rd1 Re8 23. Rd7+ Kf8 24. e5 Bxe5 25. Nxe5 Rxe5 26. Rxc7 Bc4 27. Rxc6 Ba6 28. c4 Bb7 29. Rc7 Be4+ 30. Kc3 Bxg2 31. Rg1 Bf3 32. Rxg5 Rxg5 33. Bxg5 a3 34. b4 Rb8 35. b5 Be4 36. Kb4 Kg8 37. Be3 Rd8 38. b6 Rd1 39. Kxa3 Bf3 40. b7 Bxb7 41. Rxb7 Rd8 42. c5 Ra8+ 43. Kb3 Ra6 44. a4 g5 45. Rb6 Kf7 46. Rxa6 Kf8 47. c6 Ke8 48. c7 g4 49. c8=Q+ Kf7 50. Qd7+ Kf8 51. Ra8# 1-0
+
+[Event "Arl-Pro Bench vs Stockfish19_Elo2600"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Stockfish19_Elo2600"]
+[Black "Arl-Pro"]
+[Result "0-1"]
+[Opening "Italian"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. c3 d6 6. O-O a6 7. b4 Ba7 8. Re1 h6 9. Be3 Bxe3 10. Rxe3 Ne7 11. a4 Ng6 12. d4 Ng4 13. Re2 Nf4 14. h3 h5 15. Re1 Rh6 16. Qd2 Rg6 17. Bf1 Qf6 18. hxg4 hxg4 19. Nxe5 dxe5 20. g3 Nh3+ 21. Bxh3 gxh3 22. Qe3 Bg4 23. Nd2 h2+ 24. Kg2 Rh6 25. Rac1 Rd8 26. d5 c6 27. f3 Bh3+ 28. Kxh2 Qg6 29. Qf2 cxd5 30. Kh1 Be6+ 31. Kg2 Qh5 32. Rh1 Bh3+ 33. Kg1 Qg5 34. Re1 d4 35. f4 exf4 36. Nf3 Qg4 37. Nh2 Qxg3+ 38. Qxg3 fxg3 39. Nf3 dxc3 40. Rxh3 Rxh3 41. Rc1 Rd3 42. b5 Rxf3 43. Kg2 Re3 44. bxa6 Rh2+ 45. Kg1 bxa6 46. e5 Ree2 47. Ra1 Reg2+ 48. Kf1 c2 49. a5 Rh1+ 50. Kxg2 Rxa1 51. Kf3 c1=Q 52. Kg4 g2 53. e6 g1=Q+ 54. Kh3 Qh6# 0-1
+
+[Event "Arl-Pro Bench vs Stockfish19_Elo2600"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-Pro"]
+[Black "Stockfish19_Elo2600"]
+[Result "1-0"]
+[Opening "RuyLopez"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Bd6 4. c3 f5 5. d4 a6 6. Bc4 Nf6 7. exf5 Na5 8. Be2 Nc6 9. dxe5 Bxe5 10. Nxe5 Nxe5 11. Bh5+ Nf7 12. O-O Kf8 13. c4 Nxh5 14. Qxh5 b5 15. Nc3 d6 16. cxb5 Qf6 17. Nd5 Qxf5 18. Qxf5 Bxf5 19. Nxc7 Ra7 20. b6 Rb7 21. Be3 Ke7 22. Nxa6 Bd3 23. Nb4 Bxf1 24. Kxf1 Ke6 25. a4 Nh6 26. a5 Ra8 27. a6 Kf7 28. axb7 Rxa1+ 29. Ke2 Nf5 30. b8=Q Ra4 31. Qc7+ Kg6 32. Nd5 Re4 33. b7 Re8 34. Nf4+ Kh6 35. Qf7 Ng3+ 36. hxg3 Re5 37. b8=Q Rf5 38. Qh5+ Rxh5 39. Qxd6+ Kg5 40. Nxh5+ Kxh5 41. Kf3 h6 42. g4+ Kh4 43. Qg3# 1-0
+
+[Event "Arl-Pro Bench vs Stockfish19_Elo2600"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Stockfish19_Elo2600"]
+[Black "Arl-Pro"]
+[Result "0-1"]
+[Opening "RuyLopez"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. Nc3 Nd4 5. Nxd4 exd4 6. e5 dxc3 7. exf6 Qxf6 8. Qe2+ Kd8 9. bxc3 c6 10. Bc4 d5 11. Bb3 Bd6 12. d4 Re8 13. Be3 Qg6 14. Kd2 f5 15. g3 f4 16. gxf4 Bg4 17. Qd3 Bf5 18. Qf1 Qh6 19. Re1 Bxf4 20. Kc1 a5 21. a4 Kc7 22. c4 dxc4 23. Bxc4 Qd6 24. Kb2 g5 25. c3 b5 26. Bd3 Bd7 27. axb5 cxb5 28. Bc2 a4 29. Bxf4 gxf4 30. Rg1 a3+ 31. Ka1 Qc6 32. Qd3 Bf5 33. Qd2 Bxc2 34. Qxc2 Kb6 35. Re5 Rxe5 36. dxe5 Rc8 37. Rd1 Qxc3+ 38. Qxc3 Rxc3 39. Re1 Kc7 40. e6 Kd8 41. Re4 Rc4 42. Rxc4 bxc4 43. Ka2 Ke7 44. h3 Kxe6 45. Kxa3 Kd5 46. Ka2 Kd4 47. Ka1 Kd3 48. Kb1 Kd2 49. Kb2 c3+ 50. Ka2 c2 51. Kb3 c1=Q 52. Kb4 Qc6 53. h4 Kd3 54. Ka5 Kc4 55. h5 Qb5# 0-1
+
+[Event "Arl-Pro Bench vs Stockfish19_Elo2600"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-Pro"]
+[Black "Stockfish19_Elo2600"]
+[Result "1/2-1/2"]
+[Opening "SicilianOpen"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 h6 7. Be3 Nc6 8. Nd5 Nxd5 9. exd5 Qa5+ 10. c3 Qxd5 11. Bf3 Qc4 12. Nxc6 bxc6 13. Qb3 Qxb3 14. Bxc6+ Bd7 15. Bxd7+ Kd8 16. axb3 Kxd7 17. Kd2 f5 18. Ra5 e5 19. f4 exf4 20. Bxf4 g6 21. Rha1 Be7 22. Rxa6 Rxa6 23. Rxa6 Ke6 24. b4 g5 25. Be3 Bf6 26. b5 f4 27. Bf2 Be5 28. b6 f3 29. gxf3 Bf4+ 30. Kd3 Bxh2 31. Bd4 Rf8 32. Ra7 h5 33. Rh7 h4 34. b7 Rxf3+ 35. Ke2 Rf8 36. Ba7 d5 37. b4 Bb8 38. Be3 Kf6 39. Rh5 Re8 40. Kd3 Rf8 41. Rxg5 Rh8 42. Rg1 Rh7 43. Bd4+ Kf7 44. Rf1+ Ke6 45. Rf6+ Ke7 46. Rc6 h3 47. Bg1 Rh5 48. Rc8 h2 49. Bxh2 Bxh2 50. b8=Q Bxb8 51. Rxb8 Rh4 52. Rc8 Rh3+ 53. Kd4 Kd6 54. b5 Rh4+ 55. Kd3 Rf4 56. Rc6+ Kd7 57. Kc2 Re4 58. Kb3 Rg4 59. Rc5 Kd6 60. Rc8 Kd7 61. Rc6 Re4 62. Ka3 Rf4 63. Rc5 Kd6 64. Rc8 Kd7 65. Rc6 Rh4 66. Rc5 Kd6 67. Rc8 Kd7 68. Rc6 Rf4 69. Ka2 Re4 70. Kb2 Rg4 71. Rc5 Kd6 72. Rc8 Rf4 73. Kb3 Kd7 74. Rc5 Kd6 75. Rc6+ Kd7 76. Rh6 Rg4 77. b6 Rc4 78. b7 Kc7 79. Rh7+ Kb8 80. Rd7 Rf4 81. Rxd5 Rf7 82. Rb5 Rh7 83. Kb4 Rh1 84. c4 Rh7 85. Rb6 Rh4 86. Kb5 Rh2 87. c5 Rb2+ 88. Kc6 Rxb6+ 89. Kxb6 1/2-1/2
+
+[Event "Arl-Pro Bench vs Stockfish19_Elo2600"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Stockfish19_Elo2600"]
+[Black "Arl-Pro"]
+[Result "1/2-1/2"]
+[Opening "SicilianOpen"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Bb5+ Bd7 5. Bxd7+ Nxd7 6. Qxd4 Ngf6 7. Nc3 g6 8. Be3 Bg7 9. O-O-O Qa5 10. Nd5 Qxa2 11. Nc7+ Kf8 12. Nxa8 Nc5 13. Qb4 Nfxe4 14. Qa3 Qxa3 15. bxa3 Na4 16. c4 f5 17. Bxa7 Kf7 18. Nb6 Nxb6 19. Bxb6 Rc8 20. Kc2 Rxc4+ 21. Kb3 Rc3+ 22. Kb4 Rc6 23. Be3 f4 24. Ba7 Ra6 25. Bd4 Bxd4 26. Rxd4 Rb6+ 27. Kc4 Rc6+ 28. Kb4 Rb6+ 29. Kc4 Rc6+ 30. Kb3 Nc5+ 31. Kc3 e5 32. Rb4 Ne4+ 33. Kb2 Nxf2 34. Rxb7+ Kf6 35. Rb1 Nd3+ 36. Ka2 Rc2+ 37. Kb3 Rxg2 38. Kc4 e4 39. Nd4 f3 40. Rf1 f2 41. Nc2 Rg1 42. Rbb1 Ke5 43. Rxg1 fxg1=R 44. Rxg1 d5+ 45. Kc3 Nc5 46. Rb1 Na4+ 47. Kb4 Nb6 48. Kc3 Na4+ 49. Kb4 Nb6 50. Kc5 Na4+ 1/2-1/2
+
+[Event "Arl-Pro Bench vs Stockfish19_Elo2600"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-Pro"]
+[Black "Stockfish19_Elo2600"]
+[Result "1-0"]
+[Opening "French"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 Nfd7 5. Nce2 h6 6. c3 c5 7. f4 Nc6 8. Nf3 a5 9. a4 cxd4 10. Nexd4 Be7 11. Bb5 Na7 12. Bd3 Nc6 13. Be3 Nxd4 14. Nxd4 Nc5 15. Bc2 g6 16. h4 Bxh4+ 17. Kf1 Be7 18. g4 Qb6 19. Nb5 Qc6 20. Qf3 b6 21. f5 exf5 22. gxf5 gxf5 23. Rd1 Be6 24. Nd4 Qd7 25. Nxf5 Bxf5 26. Bxf5 Qxa4 27. Rd4 Qa2 28. Rxd5 Qc4+ 29. Ke1 Ra7 30. Rd4 Qb5 31. Rxh6 Rxh6 32. Bxh6 Nd7 33. e6 fxe6 34. Bxe6 Qe5+ 35. Re4 Qh8 36. Be3 Bc5 37. Bxd7+ Kxd7 38. Bxc5 bxc5 39. Qf5+ Kd8 40. Qd5+ Kc7 41. Qxc5+ Kd7 42. Qxa7+ Kd6 43. Qb6+ Kd7 44. Qb7+ Kd6 45. Qe7+ Kd5 46. Qe6+ Kc5 47. Rc4+ Kb5 48. Qc6# 1-0
+
+[Event "Arl-Pro Bench vs Stockfish19_Elo2600"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Stockfish19_Elo2600"]
+[Black "Arl-Pro"]
+[Result "1/2-1/2"]
+[Opening "French"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. Bd3 cxd4 5. f4 Nc6 6. Nf3 Nh6 7. Nbd2 Bd7 8. a4 Ng4 9. Nb3 Bb4+ 10. Bd2 Ne3 11. Qe2 Qb6 12. h3 Bxd2+ 13. Qxd2 a5 14. Kf2 Nc4 15. Bxc4 dxc4 16. Nbxd4 Nxd4 17. Qe3 Qxb2 18. Nxd4 Qb6 19. Rhd1 Qc7 20. f5 exf5 21. e6 fxe6 22. Nxe6 Bxe6 23. Qxe6+ Qe7 24. Qd5 Rd8 25. Qxc4 Kf8 26. Rd3 Rxd3 27. cxd3 Qb4 28. Qxb4+ axb4 29. Rb1 Ke7 30. a5 Ra8 31. Ke3 Rxa5 32. Rxb4 b5 33. d4 Kd6 34. Kf4 g6 35. h4 Kc6 36. Rb2 Kd5 37. Rb4 h6 38. g3 Ke6 39. Rb3 Kd5 40. Rb4 Kc6 41. Rb3 Kd6 42. h5 gxh5 43. Rb1 Kd5 44. Rb4 Ke6 45. Rb2 Kd5 46. Rb4 Kc6 47. Rb1 Ra3 48. Rc1+ Kd5 49. Rc5+ Kxd4 50. Rxb5 Ra1 51. Kf3 Rf1+ 52. Kg2 Ra1 53. Rb6 Ra2+ 54. Kh3 Ra1 55. Rxh6 Rh1+ 56. Kg2 Ra1 57. Rxh5 Ke4 58. Rh4+ Ke5 59. Kf3 Ra3+ 60. Kf2 Ra2+ 61. Kf3 Ra3+ 62. Ke2 Rxg3 63. Rb4 Ra3 64. Rc4 Ra2+ 65. Kd3 f4 66. Rc5+ Kf6 67. Rc8 Kf5 68. Rg8 Rh2 69. Rg1 Rf2 70. Rg7 Rb2 71. Rg1 Rh2 72. Rg7 Rf2 73. Rg8 Ra2 74. Rg1 f3 75. Ke3 f2 76. Rg8 f1=Q 77. Rf8+ Ke5 78. Rxf1 Ra3+ 79. Kd2 Ra2+ 80. Kc3 Ra3+ 81. Kd2 Ra2+ 82. Kd3 Ra3+ 1/2-1/2
+
+[Event "Arl-Pro Bench vs Stockfish19_Elo2600"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Arl-Pro"]
+[Black "Stockfish19_Elo2600"]
+[Result "1-0"]
+[Opening "CaroKann"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. c3 e6 5. Nf3 c5 6. Bb5+ Nd7 7. Be3 Rc8 8. dxc5 Bxb1 9. Rxb1 Bxc5 10. Bxc5 Rxc5 11. Qa4 Nh6 12. Bxd7+ Qxd7 13. Qxa7 Rc8 14. Nd4 Ng4 15. f4 Ne3 16. Kf2 Nc4 17. Rhd1 f6 18. b3 Nxe5 19. fxe5 Qe7 20. exf6 Qxf6+ 21. Kg1 O-O 22. Rf1 Qh6 23. Nf3 Rc7 24. Qd4 Rcf7 25. Rbe1 g5 26. Qe3 Rf4 27. Qxe6+ Kg7 28. Qe5+ Qf6 29. Qxg5+ Kf7 30. Ne5+ Ke7 31. Ng6+ Kd6 32. Qxf4+ Qxf4 33. Nxf4 Kc6 34. Nxd5 Kd6 35. Rxf8 Kxd5 36. Rd8+ Kc6 37. Re6+ Kc7 38. Rd1 Kb8 39. Rd7 h5 40. Re8+ Ka7 41. Rd6 b6 42. Re7+ Ka6 43. Rd5 h4 44. c4 h3 45. Rd8 Ka5 46. a3 hxg2 47. Ra7# 1-0
+
+[Event "Arl-Pro Bench vs Stockfish19_Elo2600"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Stockfish19_Elo2600"]
+[Black "Arl-Pro"]
+[Result "0-1"]
+[Opening "CaroKann"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. f3 exf3 5. Nxf3 Nf6 6. Bd3 Bg4 7. Be3 e6 8. Qe2 Nbd7 9. Qf2 Bd6 10. O-O-O Qc7 11. Qh4 Bf4 12. Bxf4 Qxf4+ 13. Rd2 h6 14. h3 g5 15. Nxg5 Qxg5 16. hxg4 Qxh4 17. Rxh4 Ke7 18. Nd1 Rag8 19. Be2 h5 20. Ne3 hxg4 21. Rxh8 Rxh8 22. Bxg4 Nxg4 23. Nxg4 Rh1+ 24. Rd1 Rh4 25. Nf2 Rf4 26. Rd2 Nf6 27. c3 Ng4 28. Nxg4 Rxg4 29. Kc2 f5 30. Re2 Kd6 31. Kd3 Rg3+ 32. Kc4 b6 33. a4 a6 34. Kb4 Rg4 35. Ka3 c5 36. a5 cxd4 37. axb6 d3 38. b7 Kc7 39. Rxe6 d2 40. Rd6 Rxg2 41. Rd7+ Kb8 42. c4 f4 43. c5 Rg1 44. Rxd2 Kxb7 45. Rf2 Rg3+ 46. Kb4 f3 47. Kc4 Kc6 48. b3 a5 49. Ra2 Rg4+ 50. Kd3 Rf4 51. Ke3 Rf5 52. Kf2 Kb5 53. c6 Kxc6 54. Ra1 Kb6 55. Ra4 Kb5 56. Re4 Rf6 57. Rd4 Rf8 58. Rg4 Rf5 59. Rh4 Kc6 60. Rh6+ Kc5 61. Rh4 Kb5 62. Rd4 Kb6 63. Re4 Kb5 64. Rd4 Kc6 65. Re4 Rb5 66. Ra4 Kb6 67. Kxf3 Rxb3+ 68. Kf2 Kb5 69. Rd4 a4 70. Rxa4 Kxa4 71. Ke1 Rb2 72. Kf1 Kb3 73. Kg1 Kc4 74. Kf1 Kd3 75. Kg1 Ke3 76. Kh1 Kf2 77. Kh2 Rb3 78. Kh1 Rh3# 0-1

@@ -1,0 +1,94 @@
+{
+  "checkpoint": "C:\\Users\\syhrl\\Downloads\\Chess\\checkpoints\\arl_stage3_base\\best.pt",
+  "params": 14001879,
+  "epoch": 3,
+  "global_step": 16941,
+  "best_val_loss": 2.7063,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "latency": {
+    "batch_1": {
+      "avg_ms": 26.31,
+      "pos_per_sec": 38.0
+    },
+    "batch_32": {
+      "avg_ms": 30.59,
+      "pos_per_sec": 1046.1
+    }
+  },
+  "sanity": [
+    {
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "value": 0.0796,
+      "wdl": [
+        0.2016,
+        0.6764,
+        0.122
+      ],
+      "mlh": 77.06,
+      "top5": [
+        {
+          "uci": "e2e4",
+          "san": "e4",
+          "prob": 0.4786
+        },
+        {
+          "uci": "d2d4",
+          "san": "d4",
+          "prob": 0.309
+        },
+        {
+          "uci": "c2c4",
+          "san": "c4",
+          "prob": 0.1288
+        },
+        {
+          "uci": "g1f3",
+          "san": "Nf3",
+          "prob": 0.069
+        },
+        {
+          "uci": "b1c3",
+          "san": "Nc3",
+          "prob": 0.0088
+        }
+      ]
+    },
+    {
+      "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+      "value": -0.1264,
+      "wdl": [
+        0.1085,
+        0.6567,
+        0.2348
+      ],
+      "mlh": 71.89,
+      "top5": [
+        {
+          "uci": "c7c5",
+          "san": "c5",
+          "prob": 0.5412
+        },
+        {
+          "uci": "e7e5",
+          "san": "e5",
+          "prob": 0.1757
+        },
+        {
+          "uci": "d7d5",
+          "san": "d5",
+          "prob": 0.1368
+        },
+        {
+          "uci": "g8f6",
+          "san": "Nf6",
+          "prob": 0.0646
+        },
+        {
+          "uci": "e7e6",
+          "san": "e6",
+          "prob": 0.0536
+        }
+      ]
+    }
+  ]
+}

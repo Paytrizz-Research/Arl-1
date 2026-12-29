@@ -1,0 +1,17 @@
+[
+  {
+    "bsz": 64,
+    "pos_per_sec": 608.4,
+    "peak_alloc_mib": 1778.2
+  },
+  {
+    "bsz": 96,
+    "pos_per_sec": 646.0,
+    "peak_alloc_mib": 2488.0
+  },
+  {
+    "bsz": 128,
+    "pos_per_sec": 615.2,
+    "peak_alloc_mib": 3193.8
+  }
+]

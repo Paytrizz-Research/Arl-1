@@ -1,0 +1,18 @@
+{
+  "arl_name": "Arl-Base",
+  "checkpoint": "C:\\Users\\syhrl\\Downloads\\Chess\\checkpoints\\arl_stage3_base\\best.pt",
+  "opponent": "Maia3_maia3-79m_Elo1900_T0.0",
+  "simulations": 400,
+  "batch_size": 16,
+  "temperature": 0.0,
+  "games": 10,
+  "wins": 9,
+  "draws": 0,
+  "losses": 1,
+  "score_pct": 90.0,
+  "estimated_elo_diff": 381.7,
+  "estimated_arl_elo": null,
+  "avg_arl_move_ms": 781.1,
+  "avg_arl_nps": 555.7,
+  "elapsed_sec": 412.3
+}

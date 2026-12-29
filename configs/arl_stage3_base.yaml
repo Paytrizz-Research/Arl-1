@@ -1,0 +1,43 @@
+model:
+  arch: chessformer
+  in_channels: 20
+  d_model: 320
+  num_layers: 10
+  num_heads: 8
+  d_ff: 640
+  dropout: 0.03
+  smolgen_compress_dim: 16
+  smolgen_hidden_dim: 192
+  smolgen_gen_dim: 64
+  policy_dim: 160
+  value_channels: 32
+  value_hidden: 128
+  mlh_channels: 8
+  mlh_hidden: 128
+
+data:
+  data_dirs:
+    - data/stage1
+    - data/stage3_eval
+
+train:
+  checkpoint_dir: checkpoints/arl_stage3_base
+  device: cuda
+  bf16: true
+  seed: 42
+  batch_size: 128
+  grad_accum: 4
+  epochs: 3
+  lr: 4.5e-4
+  min_lr: 2.0e-5
+  warmup_steps: 1000
+  weight_decay: 0.01
+  betas: [0.9, 0.95]
+  grad_clip: 1.0
+  ema_decay: 0.998
+  w_policy: 1.0
+  w_wdl: 1.5
+  w_mlh: 0.2
+  log_every_steps: 200
+  save_every_steps: 1000
+  save_every_minutes: 10

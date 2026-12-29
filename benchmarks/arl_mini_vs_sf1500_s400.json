@@ -1,0 +1,17 @@
+{
+  "checkpoint": "checkpoints/arl_stage1_mini/best.pt",
+  "opponent": "Stockfish19_Elo1500",
+  "simulations": 400,
+  "batch_size": 24,
+  "temperature": 0.0,
+  "games": 10,
+  "wins": 8,
+  "draws": 0,
+  "losses": 2,
+  "score_pct": 80.0,
+  "estimated_elo_diff": 240.8,
+  "estimated_arl_elo": 1740.8,
+  "avg_arl_move_ms": 435.4,
+  "avg_arl_nps": 1236.1,
+  "elapsed_sec": 244.1
+}

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arl-chess"
+version = "1.0.0"
+description = "Arl-1: From-scratch Chessformer (Lc0 BT4 / ICLR 2026) neural chess engine with Batched GPU MCTS (Python & Rust) by PayTrizz Research"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "PayTrizz Research", email = "research@paytrizz.com" }]
+keywords = ["chess", "chessformer", "transformer", "mcts", "pytorch", "rust", "game-playing"]
+dependencies = [
+    "torch>=2.4",
+    "safetensors>=0.4",
+    "python-chess>=1.10",
+    "numpy>=1.26",
+    "pyyaml>=6.0",
+    "tqdm>=4.66",
+    "zstandard>=0.22",
+]
+
+[project.optional-dependencies]
+web = ["fastapi>=0.110", "uvicorn[standard]>=0.27"]
+dev = ["maturin>=1.7,<2.0", "httpx>=0.27"]
+
+[project.urls]
+Homepage = "https://paytrizz.com"
+Research = "https://paytrizz.com/research"
+Models = "https://paytrizz.com/models"
+
+[tool.setuptools.packages.find]
+where = ["src"]

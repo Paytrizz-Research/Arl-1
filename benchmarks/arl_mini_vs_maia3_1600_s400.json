@@ -1,0 +1,17 @@
+{
+  "checkpoint": "checkpoints/arl_stage1_mini/best.pt",
+  "opponent": "Maia3_maia3-79m_Elo1600_T0.0",
+  "simulations": 400,
+  "batch_size": 24,
+  "temperature": 0.0,
+  "games": 10,
+  "wins": 4,
+  "draws": 5,
+  "losses": 1,
+  "score_pct": 65.0,
+  "estimated_elo_diff": 107.5,
+  "estimated_arl_elo": null,
+  "avg_arl_move_ms": 378.0,
+  "avg_arl_nps": 1141.0,
+  "elapsed_sec": 211.0
+}
