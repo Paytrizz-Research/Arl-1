@@ -9,7 +9,7 @@ description = "Arl-1: From-scratch Chessformer (Lc0 BT4 / ICLR 2026) neural ches
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
-authors = [{ name = "PayTrizz Research", email = "research@paytrizz.com" }]
+authors = [{ name = "Syahril Haryono" }, { name = "PayTrizz Research", email = "research@paytrizz.com" }]
 keywords = ["chess", "chessformer", "transformer", "mcts", "pytorch", "rust", "game-playing"]
 dependencies = [
     "torch>=2.4",

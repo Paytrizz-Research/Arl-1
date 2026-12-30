@@ -17,7 +17,7 @@
 
 </div>
 
-**Arl-1** is a family of compact, *from-scratch* neural chess engines built by **[PayTrizz Research](https://paytrizz.com)** using a 2026 **Chessformer** architecture (Lc0 BT4 / ICLR 2026 style, **zero ResNet/CNN**), trained on high-depth Lichess/Stockfish evaluations and verified across **350 official paired-opening games** against **Stockfish 19** and **Maia3-79M**.
+**Arl-1** is a family of compact, *from-scratch* neural chess engines built by **[PayTrizz Research](https://paytrizz.com)** (founded by Syahril Haryono) using a 2026 **Chessformer** architecture (Lc0 BT4 / ICLR 2026 style, **zero ResNet/CNN**), trained on high-depth Lichess/Stockfish evaluations and verified across **350 official paired-opening games** against **Stockfish 19** and **Maia3-79M**.
 
 - **Open Weights:** [`PaytrizzResearch/Arl-1`](https://huggingface.co/PaytrizzResearch/Arl-1) (FP32 SafeTensors: `22 MB`, `53 MB`, `98 MB`)
 - **Model Card & Research Report:** [paytrizz.com/models/arl-1](https://paytrizz.com/models/arl-1) | [Technical Report](https://paytrizz.com/research/arl-1-training-a-super-gm-chessformer-neural-engine-from-scratch-with-native-rust-mcts)
@@ -239,8 +239,8 @@ Licensed under the **Apache License, Version 2.0**. See [`LICENSE`](LICENSE) and
 ```bibtex
 @software{paytrizz_arl1_2026,
   title  = {Arl-1: From-Scratch Chessformer Neural Chess Engine},
-  author = {PayTrizz Research},
+  author = {Syahril Haryono and PayTrizz Research},
   year   = {2026},
-  url    = {https://paytrizz.com/models}
+  url    = {https://github.com/Paytrizz-Research/Arl-1}
 }
 ```
